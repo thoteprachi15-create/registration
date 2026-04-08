@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    background:linear-gradient(to right, grey, rgb(190, 190, 190));
+}
+h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+form {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px gray;
+    height: 390px;
+    border-radius: 5px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background:linear-gradient(to right, blue, rgb(3, 3, 174));
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkblue;
+}
+
